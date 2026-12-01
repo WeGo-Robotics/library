@@ -1,0 +1,4 @@
+.cover .hero { width: 70%; height: auto; right: 12%; bottom: 23mm; }
+.image-pair { align-items: center; }
+.image-pair img { min-width: 0; }
+.t.pairs td:nth-child(3){ font-weight:700; white-space:nowrap; }

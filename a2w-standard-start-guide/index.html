@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../shared/css/wego_manual.css">
+<link rel="stylesheet" href="style.css">
+<title>Unitree A2-W Standard — 빠른 시작 가이드</title>
+<style>
+@page {
+  @top-left { content: "Unitree A2-W Standard"; font: 600 7.5pt "Pretendard"; color: #8a90a2; }
+  @top-right { content: "빠른 시작 가이드"; font: 500 7.5pt "Pretendard"; color: #8a90a2; }
+}
+@page cover { @top-left{content:none} @top-right{content:none} }
+@page front { @top-left{content:none} @top-right{content:none} }
+</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../shared/css/wego_web.css">
+</head>
+<body>
+<header class="wm-bar"><button class="wm-menu" type="button">목차</button><a class="wm-home" href="../">WeGo 도서관</a><span class="wm-title">Unitree A2-W Standard — 빠른 시작 가이드</span><span class="wm-ver">버전 2026.12.01</span><a class="wm-pdf" href="../pdf/Unitree_A2W_Quick_Start_Guide_KO.pdf">PDF 다운로드</a></header>
+<div class="wm-layout"><nav class="wm-toc" id="wm-toc" aria-label="목차"><a class="wm-toc-home" href="../">← WeGo 도서관</a><div class="wm-toc-h">목차</div><a class="wm-t1" href="#about">이 설명서에 대하여</a><a class="wm-t1" href="#c1"><span class="wm-n">01</span>제품 개요 및 Standard 사양</a><a class="wm-t1" href="#c2"><span class="wm-n">02</span>중요 안전 수칙</a><a class="wm-t1" href="#c3"><span class="wm-n">03</span>구조·휠-레그 및 확장 인터페이스</a><details class="wm-ch"><summary><a class="wm-t1" href="#c4"><span class="wm-n">04</span>개봉 및 전원 켜기 전 점검</a></summary><a class="wm-t2" href="#c4-s1">4.1 개봉</a><a class="wm-t2" href="#c4-s2">4.2 배터리 장착 및 초기 자세</a></details><details class="wm-ch"><summary><a class="wm-t1" href="#c5"><span class="wm-n">05</span>로봇 전원 켜기 및 R3 조종기</a></summary><a class="wm-t2" href="#c5-s1">5.1 로봇 전원 켜기</a><a class="wm-t2" href="#c5-s2">5.2 R3 조종기 구성 및 전원 켜기/끄기</a><a class="wm-t2" href="#c5-s3">5.3 최초 바인딩 및 기본 이동</a><a class="wm-t2" href="#c5-s4">5.4 모드 버튼 및 비상정지</a><a class="wm-t2" href="#c5-s5">5.5 R3 조종기 충전</a></details><details class="wm-ch"><summary><a class="wm-t1" href="#c6"><span class="wm-n">06</span>정상 종료·충전 및 운송</a></summary><a class="wm-t2" href="#c6-s1">6.1 정상 종료</a><a class="wm-t2" href="#c6-s2">6.2 배터리 케이블 연결식 충전</a><a class="wm-t2" href="#c6-s3">6.3 접촉식 충전 패드</a><a class="wm-t2" href="#c6-s4">6.4 운송 포장</a></details><a class="wm-t1" href="#c7"><span class="wm-n">07</span>청소·점검 및 보관</a><a class="wm-t1" href="#c8"><span class="wm-n">08</span>문제 해결</a><a class="wm-t1" href="#c9"><span class="wm-n">부록</span>빠른 참조</a></nav><main class="wm-main">
+
+
+<section class="cover">
+  <div class="top"><div class="logo"><img src="../shared/img/wego_logo.png" alt="WeGo Robotics"></div>
+    <div class="tag">USER GUIDE</div></div>
+  <div class="kicker">사용 가이드</div>
+  <h1>Unitree <span>A2-W</span><br>휠-레그 로봇</h1>
+  <div class="title2">Standard 표준형 · 빠른 시작 가이드</div>
+  <div class="bar"></div>
+  <div class="glow"></div>
+  <img class="hero" src="assets/a2w-cover-transparent.png" alt="Unitree A2-W Standard">
+  <div class="foot"><span>한국어판 · <span data-version>2026.12.01</span></span><span><b>WeGo Robotics</b> · go.support@wego-robotics.com</span></div>
+</section>
+<section class="front">
+  <div class="colophon" id="about">
+    <h3>이 설명서에 대하여</h3>
+    <table>
+      <tr><td>로봇</td><td>Unitree A2-W Standard 표준형</td></tr>
+      <tr><td>근거 문서</td><td>Unitree A2-W Standard 한국어 시작 가이드 · 2026년 11월</td></tr>
+      <tr><td>판</td><td>한국어판 · <span data-version>2026.12.01</span></td></tr>
+      <tr><td>문의</td><td>go.support@wego-robotics.com</td></tr>
+    </table>
+  </div>
+</section>
+<section class="front toc">
+  <h2>목차</h2>
+  <div class="sub">CONTENTS</div>
+  <ol>
+    <li><span class="n">01</span><span class="t">제품 개요 및 Standard 사양</span><span class="d"></span><span class="p" data-toc="c1"></span></li>
+    <li><span class="n">02</span><span class="t">중요 안전 수칙</span><span class="d"></span><span class="p" data-toc="c2"></span></li>
+    <li><span class="n">03</span><span class="t">구조·휠-레그 및 확장 인터페이스</span><span class="d"></span><span class="p" data-toc="c3"></span></li>
+    <li><span class="n">04</span><span class="t">개봉 및 전원 켜기 전 점검</span><span class="d"></span><span class="p" data-toc="c4"></span></li>
+    <li><span class="n">05</span><span class="t">로봇 전원 켜기 및 R3 조종기</span><span class="d"></span><span class="p" data-toc="c5"></span></li>
+    <li><span class="n">06</span><span class="t">정상 종료·충전 및 운송</span><span class="d"></span><span class="p" data-toc="c6"></span></li>
+    <li><span class="n">07</span><span class="t">청소·점검 및 보관</span><span class="d"></span><span class="p" data-toc="c7"></span></li>
+    <li><span class="n">08</span><span class="t">문제 해결</span><span class="d"></span><span class="p" data-toc="c8"></span></li>
+    <li class="app"><span class="n">부록</span><span class="t">빠른 참조</span><span class="d"></span><span class="p" data-toc="c9"></span></li>
+  </ol>
+</section>
+
+<section class="chapter">
+<div class="opener"><div class="num">CHAPTER<big>01</big></div><h1 id="c1" data-mark="c1">제품 개요 및 Standard 사양</h1></div>
+<p class="lede">Unitree A2-W는 바퀴와 다리가 결합된 구조의 4족 로봇으로, 순찰·점검, 이동 플랫폼 및 연구용으로 활용할 수 있습니다. 일반 A2 4족형과 달리 A2-W는 다리 끝에 바퀴가 장착되어 이동, 제동 및 지면 적응 특성이 다릅니다.</p>
+<table class="t tight"><caption><b>표 1.</b> A2-W Standard 주요 사양</caption>
+<thead><tr><th scope="col">사양 항목</th><th scope="col">A2-W Standard(표준형)</th></tr></thead>
+<tbody>
+<tr><td>기립 시 크기</td><td>900 × 440 × 625 mm</td></tr>
+<tr><td>엎드린 자세 크기</td><td>930 × 685 × 210 mm</td></tr>
+<tr><td>타이어 크기</td><td>직경 190 mm; 폭 51 mm</td></tr>
+<tr><td>총중량(배터리 포함)</td><td>약 52 kg</td></tr>
+<tr><td>총중량(배터리 제외)</td><td>약 45 kg</td></tr>
+<tr><td>자유도(관절 모터)</td><td>16</td></tr>
+<tr><td>관절 베어링</td><td>산업용 크로스 롤러 베어링(고정밀·고하중)</td></tr>
+<tr><td>관절 모터</td><td>저관성·고속 내전형 영구자석 동기모터(PMSM), 응답 속도 및 방열 성능 향상</td></tr>
+<tr><td>최대 관절 토크</td><td>약 180 N·m</td></tr>
+<tr><td>관절 가동 범위</td><td>몸체: -58°~58°; 허벅지: -134°~180°, -89°~225°; 종아리: -158°~-30°</td></tr>
+<tr><td>전원 전압</td><td>50.4 V</td></tr>
+<tr><td>관절 엔코더</td><td>듀얼 엔코더</td></tr>
+<tr><td>냉각 시스템</td><td>부분 공랭식</td></tr>
+<tr><td>전원 시스템</td><td>듀얼 배터리, 배터리 슬롯 2개</td></tr>
+<tr><td>배터리 용량</td><td>배터리 1개 9000 mAh / 453.6 Wh; 2개 18000 mAh / 907.2 Wh</td></tr>
+<tr><td>Wi-Fi 6、Bluetooth 5.2</td><td>지원</td></tr>
+<tr><td>스피커</td><td>지원</td></tr>
+<tr><td>마이크</td><td>마이크 어레이</td></tr>
+<tr><td>전조등</td><td>지원</td></tr>
+<tr><td>무선 벡터 추종 모듈</td><td>선택 사양</td></tr>
+<tr><td>GPS</td><td>선택 사양</td></tr>
+</tbody></table>
+</section>
+
+<section class="chapter">
+<div class="opener"><div class="num">CHAPTER<big>02</big></div><h1 id="c2" data-mark="c2">중요 안전 수칙</h1></div>
+<ul>
+<li>교육받은 성인만 조작하십시오. 최초 운용은 평탄하고 넓으며 건조한 지면에서 진행하십시오.</li>
+<li>로봇 이동 중에는 항상 시야 내에서 감시하고 어린이, 보행자, 반려동물, 계단 가장자리 및 파손되기 쉬운 물체로부터 거리를 유지하십시오.</li>
+<li>휠-레그 로봇은 미끄러지거나 굴러갈 수 있습니다. 고정하지 않은 상태로 경사면에 주차하거나 배터리를 분리하거나 운반하지 마십시오.</li>
+<li>시동 및 기립 복귀 전 로봇 주변 약 2 m 이내에 사람이나 장애물이 없는지 확인하십시오.</li>
+<li>바퀴, 관절 및 구동 부품에 손대지 마십시오. 회전 중인 바퀴를 손으로 막지 마십시오.</li>
+<li>무른 지면, 젖거나 미끄러운 지면, 자갈 및 비정상적으로 마찰이 큰 지면은 피하십시오. 복잡한 동작 전에는 현장 안전을 확인하십시오.</li>
+<li>본체의 표시 방수·방진 등급은 IP56이며 침수를 허용한다는 뜻이 아닙니다. 커넥터, 배터리함 또는 충전기에 물이 들어가지 않도록 하십시오.</li>
+<li>조종기와 상위 제어 프로그램 사이에 제어 충돌이 발생할 수 있습니다. 개발 및 디버깅 시 제어 권한을 명확히 설정하십시오.</li>
+</ul>
+</section>
+
+<section class="chapter">
+<div class="opener"><div class="num">CHAPTER<big>03</big></div><h1 id="c3" data-mark="c3">구조·휠-레그 및 확장 인터페이스</h1></div>
+<figure class="light"><div class="two image-pair"><img src="assets/image2.png" alt="A2-W 본체와 주요 부품"><img src="assets/image3.png" alt="A2-W 휠-레그 구성"></div></figure>
+<figure class="light"><img src="assets/image4.png" alt="A2-W 본체의 센서 위치"><figcaption><b>그림 1.</b> A2-W 본체·휠-레그 및 센서 위치 (Unitree 문서)</figcaption></figure>
+<p>로봇 본체 양측에 확장 인터페이스가 있습니다. 사용 전에 커넥터 유형, 전원 공급 방향, 전압 및 전류 제한을 확인하십시오.</p>
+<figure class="light"><img src="assets/image5.png" alt="왼쪽 확장 인터페이스 위치"></figure>
+<table class="t"><caption><b>표 2.</b> 확장 인터페이스 [1]–[8]</caption>
+<thead><tr><th scope="col">No.</th><th scope="col">인터페이스 유형</th><th scope="col">인터페이스 명칭</th><th scope="col">사양</th></tr></thead>
+<tbody>
+<tr><td>[1]</td><td>RS485 2+2핀 항공 커넥터</td><td>왼쪽 앞다리 전원 케이블</td><td>58V</td></tr>
+<tr><td>[2]</td><td>USB 2.0 Type-C</td><td>PC2 USB 2.0 인터페이스</td><td>DP 지원, 전력 20W 제한</td></tr>
+<tr><td>[3]</td><td>USB 3.0 Type-C</td><td>PC2 표준 USB 인터페이스</td><td>전류 1A 제한</td></tr>
+<tr><td>[4]</td><td>USB 3.0 Type-C</td><td>PC1 USB 인터페이스</td><td>포트당 전류 2A 제한</td></tr>
+<tr><td>[5]</td><td>USB 3.0 Type-C</td><td>PC1 USB 인터페이스</td><td>포트당 전류 2A 제한</td></tr>
+<tr><td>[6]</td><td>T568 8+2핀 항공 커넥터</td><td>Switch2 네트워크 포트<br>192.168.124.0/24</td><td>12V</td></tr>
+<tr><td>[7]</td><td>T568 8+2핀 항공 커넥터</td><td>Switch1 네트워크 포트<br>192.168.123.0/24</td><td>12V</td></tr>
+<tr><td>[8]</td><td>RS485 2+2핀 항공 커넥터</td><td>왼쪽 뒷다리 전원 케이블</td><td>58V</td></tr>
+</tbody></table>
+<figure class="light"><img src="assets/image6.png" alt="오른쪽 확장 인터페이스 위치"><figcaption><b>그림 2.</b> 확장 인터페이스 위치 및 사양표 (Unitree 문서)</figcaption></figure>
+<table class="t"><caption><b>표 3.</b> 확장 인터페이스 [9]–[14]</caption>
+<thead><tr><th scope="col">No.</th><th scope="col">인터페이스 유형</th><th scope="col">인터페이스 명칭</th><th scope="col">사양</th></tr></thead>
+<tbody>
+<tr><td>[9]</td><td>RS485 2+2핀 항공 커넥터</td><td>오른쪽 뒷다리 전원 케이블</td><td>58V</td></tr>
+<tr><td>[10]</td><td>CAN 2+2핀 항공 커넥터</td><td>정전압 전원 출력</td><td>24V 5A</td></tr>
+<tr><td>[11]</td><td>CAN 2+2핀 항공 커넥터</td><td>배터리 전원 출력</td><td>배터리 전압(58V)</td></tr>
+<tr><td>[12]</td><td>485 2+2핀 항공 커넥터</td><td>정전압 전원 출력</td><td>12V 6A</td></tr>
+<tr><td>[13]</td><td>485 2+2핀 항공 커넥터</td><td>정전압 전원 출력</td><td>24V 6A</td></tr>
+<tr><td>[14]</td><td>RS485 2+2핀 항공 커넥터</td><td>오른쪽 뒷다리 전원 케이블</td><td>58V</td></tr>
+</tbody></table>
+</section>
+
+<section class="chapter">
+<div class="opener"><div class="num">CHAPTER<big>04</big></div><h1 id="c4" data-mark="c4">개봉 및 전원 켜기 전 점검</h1></div>
+<h2 id="c4-s1">4.1 개봉</h2>
+<ul>
+<li>운송 상자를 평평한 지면에 놓고 포장에 표시된 방향대로 개봉하십시오.</li>
+<li>로봇, R3 조종기, 배터리, 정품 충전기 및 부속품을 꺼내 납품 목록과 대조하십시오.</li>
+<li>네 바퀴, 다리 관절, 외장 및 배터리 커넥터의 손상 여부를 점검하십시오.</li>
+<li>향후 운송을 위해 원래 포장재와 완충재를 보관하십시오.</li>
+</ul>
+<h2 id="c4-s2">4.2 배터리 장착 및 초기 자세</h2>
+<h3>1단계: 배터리 장착</h3>
+<figure class="light"><div class="two image-pair"><img src="assets/image7.png" alt="배터리 장착 준비"><img src="assets/image8.png" alt="배터리 장착 위치와 방향"></div></figure>
+<h3>2단계: 로봇 배치</h3>
+<figure class="light f45"><img src="assets/image9.png" alt="전원 켜기 전 A2-W를 수평으로 배치한 자세"><figcaption><b>그림 3.</b> A2-W 배터리 장착 및 수평 배치 자세 (Unitree 문서)</figcaption></figure>
+<ul>
+<li>A2-W를 평탄한 지면에 수평으로 놓고 본체를 지지하십시오. 본체 무게로 바퀴나 다리가 눌리지 않도록 하십시오.</li>
+<li>배터리 전원이 꺼져 있는지 확인한 후 커넥터 방향에 맞춰 배터리를 삽입하고 잠금장치가 완전히 체결되도록 하십시오.</li>
+<li>바퀴가 자유롭게 회전하고 다리에 이물질이 없으며 주변에 장애물이 없는지 확인하십시오.</li>
+<li>조종기 배터리 잔량이 충분하고 비상정지 버튼 상태를 확인할 수 있는지 점검하십시오.</li>
+</ul>
+</section>
+
+<section class="chapter">
+<div class="opener"><div class="num">CHAPTER<big>05</big></div><h1 id="c5" data-mark="c5">로봇 전원 켜기 및 R3 조종기</h1></div>
+<h2 id="c5-s1">5.1 로봇 전원 켜기</h2>
+<figure class="light"><img src="assets/image10.png" alt="배터리 전원 버튼을 짧게 누른 다음 길게 누르는 방법"><figcaption><b>그림 4.</b> A2-W 배터리 전원 버튼 시동 안내 (Unitree 문서)</figcaption></figure>
+<ul>
+<li>그림과 같이 로봇을 평탄한 지면에 놓고 작업자는 안전거리를 확보하십시오.</li>
+<li>배터리 전원 버튼을 한 번 짧게 누른 다음 3초 이상 길게 눌러 로봇을 켜십시오.</li>
+<li>시스템이 시작될 때까지 기다리십시오. 정상적으로 시작되면 로봇이 자동으로 일어섭니다. 본체가 안정된 후 이동 명령을 내리십시오.</li>
+<li>일어서지 않으면 조작을 중지하고 배터리 상태, 초기 자세 및 지면 상태를 확인하십시오.</li>
+</ul>
+<h2 id="c5-s2">5.2 R3 조종기 구성 및 전원 켜기/끄기</h2>
+<figure class="light"><img src="assets/image11.png" alt="R3 조종기 전원 버튼과 DL 표시등"><figcaption><b>그림 5.</b> 조종기 버튼 및 연결 표시 (Unitree 문서)</figcaption></figure>
+<p>조종기 전원 버튼을 짧게 한 번 누른 다음 2초 이상 길게 누르십시오. 알림음이 울리면 조종기가 켜집니다. 연결에 성공하면 우측 DL 표시등이 켜집니다. 이후 조종기로 로봇을 제어할 수 있습니다.</p>
+<h3>5.2.1 조종기 구성 및 주요 버튼</h3>
+<p>A2-W에는 R3 화면형 조종기가 제공됩니다. 좌우 스틱, L1/L2, R1/R2, 방향키, X/Y/A/B, SELECT, START, F1, F3, 전원 버튼, USB Type-C 충전 포트 및 별도의 비상정지 버튼이 있습니다. 조종기는 데이터 전송 모듈을 통해 로봇과 통신하며, 최초 사용 시 Unitree Explore App(제9장 다운로드 안내 참조)에서 바인딩해야 합니다.</p>
+<p>R3 조종기 주요 버튼</p>
+<figure class="light"><div class="two image-pair"><img src="assets/image12.png" alt="R3 조종기 앞면 부품 번호"><img src="assets/image13.png" alt="R3 조종기 뒷면 부품 번호"></div><figcaption><b>그림 6.</b> 조종기 부품 번호 (Unitree 문서)</figcaption></figure>
+<table class="t tight pairs"><caption><b>표 4.</b> R3 조종기 부품 목록</caption>
+<thead><tr><th scope="col">번호</th><th scope="col">부품</th><th scope="col">번호</th><th scope="col">부품</th></tr></thead>
+<tbody>
+<tr><td>[1]</td><td>오른쪽 스틱</td><td>[11]</td><td>전원 연결 표시등</td></tr>
+<tr><td>[2]</td><td>왼쪽 스틱</td><td>[12]</td><td>전원 버튼</td></tr>
+<tr><td>[3]</td><td>L1/L2 버튼</td><td>[13]</td><td>데이터 전송 표시등</td></tr>
+<tr><td>[4]</td><td>R1/R2 버튼</td><td>[14]</td><td>F3(기능 설정 버튼)</td></tr>
+<tr><td>[5]</td><td>Type-C 충전 포트</td><td>[15]</td><td>START</td></tr>
+<tr><td>[6]</td><td>왼쪽 방향키</td><td>[16]</td><td>오른쪽 버튼</td></tr>
+<tr><td>[7]</td><td>전원 연결 표시등</td><td>[17]</td><td>블루투스 신호 표시등</td></tr>
+<tr><td>[8]</td><td>SELECT</td><td>[18]</td><td>비상정지 버튼</td></tr>
+<tr><td>[9]</td><td>F1(기능 설정 버튼)</td><td>[19]</td><td>비상정지 표시등</td></tr>
+<tr><td>[10]</td><td>충전 상태 표시등</td><td></td><td></td></tr>
+</tbody></table>
+<h3>5.2.2 스틱 장착 및 조종기 전원 켜기/끄기</h3>
+<ul>
+<li>스틱 장착: 조종기 보관 위치에서 스틱을 꺼내 시계 방향으로 돌려 단단히 조이십시오.</li>
+<li>전원 켜기: 전원 버튼을 한 번 짧게 누른 다음 2초 이상 길게 눌러 알림음 2회를 확인하십시오.</li>
+<li>전원 끄기: 전원 버튼을 한 번 짧게 누른 다음 2초 이상 길게 눌러 알림음 3회를 확인하십시오.</li>
+<li>연결되면 우측 DL 표시등이 켜집니다. 연결되지 않으면 로봇을 조작하지 마십시오.</li>
+</ul>
+<h2 id="c5-s3">5.3 최초 바인딩 및 기본 이동</h2>
+<ul>
+<li>Unitree Explore App을 열고 Device → Data → Remote Control로 이동하십시오.</li>
+<li>해당 조종기 ID를 입력하고 SELECT 버튼을 3초 이상 길게 눌러 바인딩하십시오.</li>
+<li>조종기를 재시작하고 우측 DL 표시등이 켜지는지 확인하십시오.</li>
+<li>왼쪽 스틱 앞/뒤: 전진/후진, 왼쪽/오른쪽: 횡이동.</li>
+<li>오른쪽 스틱 왼쪽/오른쪽: 제자리 좌회전/우회전. 스틱에서 손을 떼면 중앙으로 복귀해야 합니다.</li>
+</ul>
+<figure class="light"><div class="two image-pair"><img src="assets/image14.png" alt="앱의 Remote Control 메뉴"><img src="assets/image15.png" alt="앱의 조종기 코드 입력 화면"></div><figcaption><b>그림 7.</b> App 조종기 코드 설정 (Unitree 문서)</figcaption></figure>
+<h2 id="c5-s4">5.4 모드 버튼 및 비상정지</h2>
+<div class="box note"><div class="h">참고 · 모드 버튼 표</div><p>원본 표의 일부 항목은 두 열에 반복되어 있습니다. 실제 조작 전 해당 펌웨어의 제조사 조종기 안내를 확인하십시오.</p></div>
+<table class="t"><caption><b>표 5.</b> 모드 버튼 및 기능</caption>
+<thead><tr><th scope="col">버튼 / 조작 방법</th><th scope="col">기능 설명</th></tr></thead>
+<tbody>
+<tr><th colspan="2">기본 이동 제어</th></tr>
+<tr><td>왼쪽 스틱: 앞으로 / 뒤로</td><td>왼쪽 스틱: 앞으로 / 뒤로</td></tr>
+<tr><td>전진 / 후진</td><td>전진 / 후진</td></tr>
+<tr><td>왼쪽 스틱: 왼쪽 / 오른쪽</td><td>왼쪽 스틱: 왼쪽 / 오른쪽</td></tr>
+<tr><th colspan="2">모드 전환(Switch Mode)</th></tr>
+<tr><td>L2(길게 누름) + B(한 번 누름)</td><td>L2(길게 누름) + B(한 번 누름)</td></tr>
+<tr><td>댐핑 모드(긴급 정지)</td><td>댐핑 모드(긴급 정지)</td></tr>
+<tr><td>L2(길게 누름) + A(한 번 누름)</td><td>L2(길게 누름) + A(한 번 누름)</td></tr>
+<tr><td>START</td><td>START</td></tr>
+<tr><td>잠금 해제 / 기본 보행</td><td>잠금 해제 / 기본 보행</td></tr>
+<tr><td>L2(길게 누름) + START(한 번 누름)</td><td>L2(길게 누름) + START(한 번 누름)</td></tr>
+<tr><td>달리기 모드</td><td>달리기 모드</td></tr>
+<tr><th colspan="2">사용자 지정 동작(Custom Action)</th></tr>
+<tr><td>L2(길게 누름) + X(한 번 누름)</td><td>L2(길게 누름) + X(한 번 누름)</td></tr>
+<tr><td>넘어진 후 일어서기</td><td>넘어진 후 일어서기</td></tr>
+<tr><th colspan="2">매개변수 설정(Parameter Settings)</th></tr>
+<tr><td>L1(길게 누름) + 방향키 위/아래(한 번 누름); START(종료)</td><td>L1(길게 누름) + 방향키 위/아래(한 번 누름); START(종료)</td></tr>
+<tr><td>본체 높이 조절</td><td>본체 높이 조절</td></tr>
+<tr><td>방향키 위 / 아래</td><td>방향키 위 / 아래</td></tr>
+<tr><th colspan="2">기능 설정(Function)</th></tr>
+<tr><td>F3(연속 3회 누름)</td><td>F3(연속 3회 누름)</td></tr>
+<tr><td>소리 / 진동 모드 전환</td><td>소리 / 진동 모드 전환</td></tr>
+</tbody></table>
+<h2 id="c5-s5">5.5 R3 조종기 충전</h2>
+<ul>
+<li>조종기를 끄고 규격에 맞는 5 V / 2 A USB 충전기와 Type-C 케이블을 사용하십시오.</li>
+<li>충전 중 배터리 표시등은 약 1 Hz로 점멸하며, 모든 표시등이 켜지면 충전이 완료된 것입니다.</li>
+<li>조종기 배터리 용량은 780 mAh, 정격 사용 시간은 약 5시간입니다. 개방된 환경에서 조종 거리는 100 m 이상이나 보장 수치는 아닙니다.</li>
+</ul>
+</section>
+
+<section class="chapter">
+<div class="opener"><div class="num">CHAPTER<big>06</big></div><h1 id="c6" data-mark="c6">정상 종료·충전 및 운송</h1></div>
+<h2 id="c6-s1">6.1 정상 종료</h2>
+<ul>
+<li>평탄한 지면에서 로봇을 정지시키고 안정적으로 서 있도록 하십시오.</li>
+<li>L2를 길게 누른 상태에서 A를 두 번 눌러 관절을 차례로 잠그고 로봇을 엎드린 자세로 전환하십시오.</li>
+<li>로봇이 안정적으로 엎드린 후 배터리 전원 버튼을 한 번 짧게 누르고 다시 3초 이상 길게 눌러 전원을 끄십시오.</li>
+<li>전원이 꺼지고 움직임이 완전히 멈춘 것을 확인한 뒤 배터리를 분리하십시오. 장기 보관 시 배터리를 분리하십시오.</li>
+</ul>
+<div class="box warn"><div class="h">경고 · 전원 차단</div><p>서 있거나 움직이는 중에 전원을 직접 차단하지 마십시오. 로봇이 갑자기 쓰러질 수 있습니다.</p></div>
+<h2 id="c6-s2">6.2 배터리 케이블 연결식 충전</h2>
+<figure class="light"><img src="assets/image16.png" alt="A2-W 본체에서 배터리 분리"></figure>
+<p>① 배터리 잠금 클립을 누른 상태로 A2-W 본체에서 배터리를 분리하십시오.</p>
+<figure class="light"><img src="assets/image17.png" alt="케이블 연결식 충전기 연결"><figcaption><b>그림 8.</b> 케이블 연결식 충전기 연결 방법 (Unitree 문서)</figcaption></figure>
+<p>② 먼저 충전기를 AC 전원에 연결하십시오.</p>
+<p>③ 그다음 A2-W 배터리를 연결하십시오.</p>
+<ul>
+<li>로봇 전원을 끄고 본체에서 배터리를 분리한 후 실온까지 식히십시오.</li>
+<li>배터리, 충전기 및 커넥터에 손상이 없고 배터리 스위치가 꺼져 있는지 확인하십시오.</li>
+<li>먼저 정품 충전기를 AC 100–240 V, 50/60 Hz 전원에 연결한 다음 배터리를 연결하십시오.</li>
+<li>충전 표시등이 점멸하며, 완충되면 표시등이 꺼집니다.</li>
+<li>충전이 완료되면 충전기를 분리하고 필요하면 배터리를 다시 장착하십시오.</li>
+</ul>
+<div class="box caution"><div class="h">주의 · 케이블 연결식 충전</div><p>배터리가 로봇 본체에 장착된 상태에서는 케이블 연결식 충전을 하지 마십시오. 정품이 아닌 충전기는 사용하지 마십시오.</p></div>
+<h2 id="c6-s3">6.3 접촉식 충전 패드</h2>
+<h3>1. 충전 전 점검</h3>
+<p>매번 충전하기 전에 A2-W 로봇 하부의 충전 전극과 충전 패드 표면의 전극에 이물질이 끼어 있지 않은지 확인하십시오. 마른 천으로 전극 표면을 닦아 충전 중 안정적으로 접촉되도록 하십시오.</p>
+<h3>2. 충전 전원 연결</h3>
+<p>A2-W 접촉식 충전 패드를 실내의 넓고 개방된 공간에 설치하십시오.</p>
+<p>먼저 리튬 배터리 충전기를 교류 전원(AC 100–240 V, 50/60 Hz)에 연결한 다음 충전기 출력 단자를 접촉식 충전 패드의 전원 포트에 연결하십시오. 아래 그림을 참조하십시오.</p>
+<div class="box caution"><div class="h">주의 · 충전 전극과 전원 연결</div><p>충전 전 전극 표면이 건조하고 깨끗한지 확인하고 위 순서대로 전원을 연결하여 접촉 불량이나 장비 손상을 방지하십시오.</p></div>
+<figure class="light"><img src="assets/image18.png" alt="접촉식 충전 패드 전원 연결"></figure>
+<h3>3. 충전 시작</h3>
+<p>접촉식 충전 패드를 사용할 때는 먼저 조종기로 A2-W 로봇을 제어하여 충전 패드에 표시된 방향에 따라 엎드린 자세 또는 등을 대고 누운 자세로 배치하십시오.</p>
+<p>로봇 하부의 충전 전극 2개가 충전 패드의 전극 2개에 정확히 접촉하도록 하십시오. 정상적으로 접촉되면 충전이 시작됩니다.</p>
+<p>배터리가 완전히 충전되면 충전기와 배터리 사이의 충전 연결이 자동으로 차단됩니다.</p>
+<p>주의사항:</p>
+<ul>
+<li>로봇은 엎드린 자세 또는 등을 대고 누운 자세로 충전할 수 있습니다.</li>
+<li>로봇 하부 전극과 충전 패드 전극이 충분히 접촉해야 합니다.</li>
+<li>로봇을 옆으로 눕힌 자세에서는 충전하지 마십시오.</li>
+<li>완충 후 충전 연결이 자동으로 차단되므로 수동으로 충전을 중지할 필요가 없습니다.</li>
+</ul>
+<figure class="light h70"><img src="assets/image19.png" alt="접촉식 충전 패드 위의 A2-W 자세"><figcaption><b>그림 9.</b> A2-W 접촉식 충전 패드 연결 및 엎드린 자세 충전 (Unitree 문서)</figcaption></figure>
+<div class="box caution"><div class="h">주의 · 접촉식 충전</div><p>접촉식 충전은 선택 사양이며 케이블 연결식 충전과 다릅니다. 배터리를 본체에 장착한 상태로 충전할 수 있습니다. 케이블 연결식 충전 절차를 접촉식 충전에 적용하지 마십시오.</p></div>
+<h2 id="c6-s4">6.4 운송 포장</h2>
+<figure class="light f60"><img src="assets/image20.png" alt="운송용 휠-레그 접이 자세"><figcaption><b>그림 10.</b> A2-W 운송용 접이 자세 (Unitree 문서)</figcaption></figure>
+<ul>
+<li>로봇 전원을 끄고 움직임이 멈춘 것을 확인한 뒤 제조사 운송 안내에 따라 휠-레그를 접으십시오.</li>
+<li>로봇을 정품 운송 상자 하단에 넣고 완충재를 설치하십시오.</li>
+<li>조종기, 배터리 및 부속품을 각각 배치하여 단단히 고정하십시오.</li>
+</ul>
+</section>
+
+<section class="chapter">
+<div class="opener"><div class="num">CHAPTER<big>07</big></div><h1 id="c7" data-mark="c7">청소·점검 및 보관</h1></div>
+<ul>
+<li>청소 전 전원을 끄고 배터리를 분리하십시오. 부드러운 마른 천으로 본체, 바퀴 및 센서 표면을 닦으십시오.</li>
+<li>바퀴 마모, 휠 축의 풀림, 다리 관절의 이상 소음, 체결 부품 및 커넥터를 점검하십시오.</li>
+<li>서늘하고 건조하며 통풍이 잘되는 곳에 보관하고 고온, 비 및 직사광선을 피하십시오.</li>
+<li>장기 보관 시 배터리 잔량을 정기적으로 점검하십시오. 제조사는 약 30% 미만일 때 약 70%까지 충전한 후 보관할 것을 권장합니다.</li>
+<li>배터리 팽창, 누액, 비정상적인 발열 또는 기계적 손상이 발견되면 즉시 사용을 중지하고 A/S에 문의하십시오.</li>
+</ul>
+</section>
+
+<section class="chapter">
+<div class="opener"><div class="num">CHAPTER<big>08</big></div><h1 id="c8" data-mark="c8">문제 해결</h1></div>
+<table class="t"><caption><b>표 6.</b> 증상별 조치</caption>
+<thead><tr><th scope="col">증상</th><th scope="col">권장 조치</th></tr></thead>
+<tbody>
+<tr><td>전원을 켠 후 일어서지 않음</td><td>초기 자세, 배터리 잠금 및 잔량을 확인하십시오. 복구되지 않으면 기술 지원에 문의하십시오.</td></tr>
+<tr><td>조종기로 제어할 수 없음</td><td>조종기 전원, 바인딩 ID, DL 표시등 및 비상정지 상태를 확인하십시오.</td></tr>
+<tr><td>휠-레그 비정상 미끄러짐 또는 보호 정지</td><td>조작을 중지하고 지면 마찰, 바퀴 및 관절의 이물질을 점검하십시오.</td></tr>
+<tr><td>배터리/충전 표시 이상</td><td>충전을 중지하고 제조사 LED 고장 표시표를 확인하십시오. 임의로 분해하지 마십시오.</td></tr>
+<tr><td>비상정지 후 이동 불가</td><td>제조사 지침에 따라 비상정지를 해제하고 최소 3초 기다린 뒤 로봇을 재시작하십시오.</td></tr>
+</tbody></table>
+</section>
+
+<section class="chapter app">
+<div class="opener"><div class="num">APPENDIX<big>부록</big></div><h1 id="c9" data-mark="c9">빠른 참조</h1></div>
+<table class="t"><caption><b>표 7.</b> 빠른 참조</caption>
+<thead><tr><th scope="col">조작</th><th scope="col">핵심 절차</th></tr></thead>
+<tbody>
+<tr><td>전원 켜기</td><td>평지에서 올바르게 엎드린 자세 → 배터리 버튼 짧게 누른 후 3초 초과 길게 누름 → 자동 기립 대기</td></tr>
+<tr><td>R3 조종기</td><td>짧게 누른 후 2초 초과 길게 누름 → DL 표시등 확인</td></tr>
+<tr><td>바인딩</td><td>Explore App → Device/Data/Remote Control → ID 입력 → SELECT 3초 초과 → 조종기 재시작</td></tr>
+<tr><td>이동</td><td>왼쪽 스틱: 전후/횡이동; 오른쪽 스틱: 좌우 회전</td></tr>
+<tr><td>비상정지</td><td>물리적 비상정지 버튼; 복귀 전 최소 3초 대기 후 로봇 재시작</td></tr>
+<tr><td>전원 끄기</td><td>평지에서 안정적으로 정지 → L2+A 두 번으로 엎드림 → 배터리 버튼 짧게 누른 후 3초 초과 길게 누름</td></tr>
+<tr><td>케이블 연결식 충전</td><td>전원 끄고 배터리 분리 → AC 전원 먼저 연결 → 배터리 연결 → 완충 후 분리</td></tr>
+<tr><td>접촉식 충전(선택 사양)</td><td>충전 패드 연결 → 전극 청소 → 올바른 자세로 접촉 → 충전 상태 확인</td></tr>
+</tbody></table>
+</section>
+
+</main></div>
+<div class="wm-scrim"></div>
+<script>
+(function(){var b=document.body,t=document.getElementById('wm-toc'),a={},on=null;
+document.querySelector('.wm-menu').onclick=function(){b.classList.toggle('wm-open')};
+document.querySelector('.wm-scrim').onclick=function(){b.classList.remove('wm-open')};
+addEventListener('keydown',function(e){if(e.key==='Escape')b.classList.remove('wm-open')});
+t.addEventListener('click',function(e){if(e.target.closest('a'))b.classList.remove('wm-open')});
+t.querySelectorAll('a').forEach(function(x){a[x.hash.slice(1)]=x});
+function set(id){var x=a[id];if(!x||x===on)return;if(on)on.classList.remove('on');on=x;x.classList.add('on');
+var d=x.closest('details');t.querySelectorAll('details').forEach(function(y){y.open=y===d});
+var r=x.getBoundingClientRect(),q=t.getBoundingClientRect();if(r.top<q.top||r.bottom>q.bottom)t.scrollTop+=r.top-q.top-q.height/3}
+var hs=Object.keys(a).map(function(id){return document.getElementById(id)}).filter(Boolean),k=0;
+function spy(){var y=innerHeight*.3,c=null;for(var i=0;i<hs.length&&hs[i].getBoundingClientRect().top<=y;i++)c=hs[i];if(c)set(c.id)}
+addEventListener('scroll',function(){if(!k){k=1;requestAnimationFrame(function(){k=0;spy()})}},{passive:true});spy()})();
+</script>
+</body>
+</html>
