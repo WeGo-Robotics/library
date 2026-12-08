@@ -1,0 +1,19 @@
+.cover .hero { width: 72%; height: auto; right: 14%; bottom: 25mm; max-height: 110mm; object-fit: contain; }
+.source-crop { overflow: hidden; }
+.image-pair { max-width: 100mm; margin-inline: auto; align-items: center; }
+.app-image img { max-height: 95mm; width: auto; max-width: 100%; margin-inline: auto; }
+.table-region { overflow-wrap: anywhere; }
+@media screen {
+  .toc a { color: inherit; text-underline-offset: .18em; }
+  .toc li { flex-wrap: wrap; }
+  .toc li small { flex-basis: 100%; padding-left: 12mm; }
+  .toc li small a { display: inline-block; margin: .15rem .65rem .15rem 0; }
+  .table-region { overflow-x: auto; }
+}
+@media print {
+  /* Paint the edition page above the shared, fixed PDF watermark. */
+  .edition-page { position: relative; z-index: 51; background: #fff; }
+  .dimensions-figure img { position: relative; z-index: 51; background: #fff; }
+  .toc li small { display: none; }
+  .toc a { color: inherit; text-decoration: none; }
+}
