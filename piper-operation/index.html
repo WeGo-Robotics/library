@@ -18,7 +18,7 @@
 <link rel="stylesheet" href="../shared/css/wego_web.css">
 </head>
 <body>
-<header class="wm-bar"><button class="wm-menu" type="button">목차</button><a class="wm-home" href="../">WeGo 도서관</a><span class="wm-title">AgileX PiPER 로봇팔 — 운용 설명서</span><span class="wm-ver">버전 2026.11.17</span><a class="wm-pdf" href="../pdf/AgileX_PiPER_Manual_KO.pdf">PDF 다운로드</a></header>
+<header class="wm-bar"><button class="wm-menu" type="button">목차</button><a class="wm-home" href="../">WeGo 도서관</a><span class="wm-title">AgileX PiPER 로봇팔 — 운용 설명서</span><span class="wm-ver">버전 2026.12.17</span><a class="wm-pdf" href="../pdf/AgileX_PiPER_Manual_KO.pdf">PDF 다운로드</a></header>
 <div class="wm-layout"><nav class="wm-toc" id="wm-toc" aria-label="목차"><a class="wm-toc-home" href="../">← WeGo 도서관</a><div class="wm-toc-h">목차</div><a class="wm-t1" href="#about">이 설명서에 대하여</a><details class="wm-ch"><summary><a class="wm-t1" href="#c1"><span class="wm-n">01</span>소개와 사양</a></summary><a class="wm-t2" href="#c1-s1">구성품</a><a class="wm-t2" href="#c1-s2">성능 사양</a><a class="wm-t2" href="#c1-s3">그리퍼 사양 (선택)</a><a class="wm-t2" href="#c1-s4">Modified DH 파라미터</a></details><details class="wm-ch"><summary><a class="wm-t1" href="#c2"><span class="wm-n">02</span>중요 안전 수칙</a></summary><a class="wm-t2" href="#c2-s1">책임의 한계</a></details><details class="wm-ch"><summary><a class="wm-t1" href="#c3"><span class="wm-n">03</span>전기 인터페이스</a></summary><a class="wm-t2" href="#c3-s1">전기 패널</a><a class="wm-t2" href="#c3-s2">끝 관절 예비 인터페이스</a><a class="wm-t2" href="#c3-s3">메인 컨트롤러 CAN 종단 저항 스위치</a></details><details class="wm-ch"><summary><a class="wm-t1" href="#c4"><span class="wm-n">04</span>좌표계 · 특이 자세 · 영점</a></summary><a class="wm-t2" href="#c4-s1">원점</a><a class="wm-t2" href="#c4-s2">사용자 좌표계</a><a class="wm-t2" href="#c4-s3">특이 자세</a><a class="wm-t2" href="#c4-s4">영점</a></details><details class="wm-ch"><summary><a class="wm-t1" href="#c5"><span class="wm-n">05</span>작업 공간과 설치</a></summary><a class="wm-t2" href="#c5-s1">작업 공간과 가반 하중</a><a class="wm-t2" href="#c5-s2">베이스 설치</a><a class="wm-t2" href="#c5-s3">끝단 설치 (그리퍼 · 티칭 그리퍼)</a><a class="wm-t2" href="#c5-s4">책상 설치 모듈</a><a class="wm-t2" href="#c5-s5">관절 영점 표시</a><a class="wm-t2" href="#c5-s6">설치 방식 설정</a></details><details class="wm-ch"><summary><a class="wm-t1" href="#c6"><span class="wm-n">06</span>CAN 연결과 전원 투입</a></summary><a class="wm-t2" href="#c6-s1">CAN 연결</a><a class="wm-t2" href="#c6-s2">끝 관절 전기 연결</a><a class="wm-t2" href="#c6-s3">처음 전원 넣기</a></details><details class="wm-ch"><summary><a class="wm-t1" href="#c7"><span class="wm-n">07</span>드래그 티칭</a></summary><a class="wm-t2" href="#c7-s1">버튼 조작</a><a class="wm-t2" href="#c7-s2">순서</a></details><details class="wm-ch"><summary><a class="wm-t1" href="#c8"><span class="wm-n">08</span>호스트 소프트웨어 ArmRobotUA</a></summary><a class="wm-t2" href="#c8-s1">통신</a><a class="wm-t2" href="#c8-s2">메뉴 · 속도 · Enable · 비상 정지</a><a class="wm-t2" href="#c8-s3">조작 기능 영역</a><a class="wm-t2" href="#c8-s4">3D 시뮬레이션 모델</a><a class="wm-t2" href="#c8-s5">궤적 라이브러리 (TraceLib)</a><a class="wm-t2" href="#c8-s6">관절 상태와 로봇팔 상태</a></details><details class="wm-ch"><summary><a class="wm-t1" href="#c9"><span class="wm-n">09</span>2차 개발과 CAN 프로토콜</a></summary><a class="wm-t2" href="#c9-s1">CAN 프로토콜</a></details><details class="wm-ch"><summary><a class="wm-t1" href="#c10"><span class="wm-n">10</span>유지 보수와 비상 대응</a></summary><a class="wm-t2" href="#c10-s1">정비</a><a class="wm-t2" href="#c10-s2">비상 대응</a></details></nav><main class="wm-main">
 
 
@@ -33,7 +33,7 @@
   <p class="lead">안전 수칙과 사양, 전기 인터페이스와 표시등, 원점 · 특이 자세 · 영점, 기계 설치, CAN 연결과 첫 전원 투입, 드래그 티칭,
     호스트 소프트웨어 ArmRobotUA, 유지 보수와 치수 도면까지 AgileX 공식 사용 설명서를 한국어로 옮겼습니다.</p>
   <img class="arm" src="assets/piper_render.png" alt="">
-  <div class="foot"><span>한국어판 · <span data-version>2026.11.17</span></span><span><b>WeGo Robotics</b> · go.support@wego-robotics.com</span></div>
+  <div class="foot"><span>한국어판 · <span data-version>2026.12.17</span></span><span><b>WeGo Robotics</b> · go.support@wego-robotics.com</span></div>
 </section>
 
 <!-- ═══════════════════════ 이 설명서에 대하여 ═══════════════════════ -->
@@ -44,7 +44,7 @@
       <tr><td>로봇</td><td>AgileX PiPER 6자유도 로봇팔 (2-Finger 그리퍼 · 티칭 그리퍼 선택)</td></tr>
       <tr><td>근거 문서</td><td>AgileX <i>PIPER Product User Manual (EN)</i> V1.0 2025.06 (agilexsupport.yuque.com, 2026-08-25 판)</td></tr>
       <tr><td>함께 보는 책</td><td><a data-manual="piper-guide" href="../piper-guide/"><b>AgileX PiPER 사용 가이드</b></a> (ArmRobotUA 따라 하기 · 텔레오퍼레이션 · 영점 학습 · Python SDK · ROS · MoveIt2)</td></tr>
-      <tr><td>판</td><td>한국어판 · <span data-version>2026.11.17</span></td></tr>
+      <tr><td>판</td><td>한국어판 · <span data-version>2026.12.17</span></td></tr>
       <tr><td>문의</td><td>go.support@wego-robotics.com</td></tr>
     </table>
     <p>본문은 AgileX 공식 사용 설명서를 옮긴 것이며, 장 순서는 WeGo 설명서 형식에 맞췄습니다 (안전 수칙을 2장으로). 펌웨어와 ArmRobotUA 버전에 따라 화면과 기능이 달라질 수 있습니다.</p>
@@ -444,7 +444,7 @@
 <section class="chapter">
   <div class="opener"><div class="num">CHAPTER<big>08</big></div><h1 id="c8" data-mark="c8">호스트 소프트웨어 ArmRobotUA</h1></div>
   <p class="lede">ArmRobotUA는 Windows 7 이상에서 쓰는 호스트 소프트웨어입니다. 이 소프트웨어로 로봇팔을 조작하고 피드백 데이터를 읽을 수 있습니다. 처음 따라 하는 순서는 <a data-manual="piper-guide" href="../piper-guide/">PiPER 사용 가이드</a> 3장을 보십시오. <span class="src">문서</span></p>
-  <p>내려받기: AgileX 사용 설명서의 링크 (Dropbox, <code>ArmRobotUA_V1.6.0.260617_beta-1.exe</code>, 2026-08-25 판 기준)</p>
+  <p>내려받기: ArmRobotUA V1.6.3.260828 release (Windows, 펌웨어 V1 · V2 공용) — <a href="https://drive.google.com/file/d/1GQRrdYOVgxZ_6lNV4RbFSTZ3AK1918yu/view?usp=sharing">drive.google.com/file/d/1GQRrdYOVgxZ_6lNV4RbFSTZ3AK1918yu</a>. 원문(AgileX 사용 설명서 2026-08-25 판)은 V1.6.0 beta(Dropbox)를 가리킵니다. 펌웨어 업데이트 전 확인할 점은 <a data-manual="piper-guide" href="../piper-guide/">PiPER 사용 가이드</a> 3장을 보십시오.</p>
   <div class="two">
     <figure class="light f45"><img src="assets/ax_035.png" alt=""><figcaption><b>그림 32.</b> ArmRobotUA</figcaption></figure>
     <figure class="light"><img src="assets/ax_036.png" alt=""><figcaption><b>그림 33.</b> 호스트 조작 화면</figcaption></figure>
